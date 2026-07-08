@@ -18,7 +18,7 @@
     "@types/react-copy-to-clipboard": "^5.0.4",
     "@types/react-dom": "^18.0.11",
     "@types/react-scroll-to-bottom": "^4.2.0",
-    "@types/uuid": "^9.0.0",
+    "@types/uuid": "11.0.0",
     "@types/webextension-polyfill": "^0.10.0",
     "@typescript-eslint/eslint-plugin": "^5.52.0",
     "@typescript-eslint/parser": "^5.52.0",
@@ -78,7 +78,7 @@
     "remark-supersub": "^1.0.0",
     "swr": "^2.1.0",
     "use-immer": "^0.8.1",
-    "uuid": "^9.0.0",
+    "uuid": "14.0.1",
     "webextension-polyfill": "^0.10.0",
     "websocket-as-promised": "^2.0.1",
     "zustand": "^4.3.3"
